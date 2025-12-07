@@ -1,6 +1,48 @@
+# Visual Studio
 .vs/
-bin/
-obj/
 *.user
 *.suo
-*.vscode/
+*.userosscache
+*.sln.docstates
+*.VC.db
+
+# VS Code
+.vscode/
+
+# Build output
+/bin/
+/obj/
+/out/
+
+# Rider
+.idea/
+
+# Publish folder
+/publish/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Dotnet temp files
+*.dotCover
+*.dotMemory
+*.dotSettings.user
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Database
+*.mdf
+*.ldf
+
+# Others
+*.pdb
+*.exe
+*.dll
+*.cache
