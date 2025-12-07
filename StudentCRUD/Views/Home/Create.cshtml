@@ -1,0 +1,90 @@
+﻿@model StudentCRUD.Models.AddStudentViewModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h5>Student Information</h5>
+        </div>
+        <div class="card-body">
+            <form asp-action="Create" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label asp-for="FirstName" class="form-label">First Name *</label>
+                        <input asp-for="FirstName" class="form-control" />
+                        <span asp-validation-for="FirstName" class="text-danger"></span>
+                    </div>
+                    <div class="col-md-6">
+                        <label asp-for="LastName" class="form-label">Last Name *</label>
+                        <input asp-for="LastName" class="form-control" />
+                        <span asp-validation-for="LastName" class="text-danger"></span>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label asp-for="Saddress" class="form-label">Address  *</label>
+                        <input asp-for="Saddress" class="form-control" />
+                        <span asp-validation-for="Saddress" class="text-danger"></span>
+                    </div>                  
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Gender *</label>
+                    <div>
+                        <input asp-for="Gender" type="radio" value="Male" class="form-check-input" id="Gender" />
+                        <label for="AuthorizedYes" class="form-check-label">Male</label>&nbsp;  &nbsp;
+                        <input asp-for="Gender" type="radio" value="Female" class="form-check-input" id="Gender" />
+                        <label for="AuthorizedNo" class="form-check-label">Female</label>
+                    </div>
+                    <span asp-validation-for="Gender" class="text-danger"></span>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label asp-for="MobileNumber" class="form-label">Phone *</label>
+                        <input asp-for="MobileNumber" class="form-control" placeholder="(XXX) XXX-XXXX" />
+                        <span asp-validation-for="MobileNumber" class="text-danger"></span>
+                    </div>
+                </div>
+
+                    <div class="col-md-6">
+                        <label asp-for="Email" class="form-label">Email Address *</label>
+                        <input asp-for="Email" type="email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+               
+                    <br />
+                <div class="mb-3">
+                    
+                    <label asp-for="Faculty" class="form-label">Faculty *</label>
+                    <select asp-for="Faculty" class="form-select">
+                        <option value="">-- Select Faculty --</option>
+                        <option value="BIM">BIM</option>
+                        <option value="BBA">BBA</option>
+                        <option value="BIT">BIT</option>
+                    </select>
+                    <span asp-validation-for="Faculty" class="text-danger"></span>
+                   
+                </div>
+
+               
+
+                <button type="submit" value="Create" class="btn btn-primary">Create</button>
+            </form>
+            </div>
+        </div>
+    </div>
+    
+    <div class="mt-3">
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+    </div>
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

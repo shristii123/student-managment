@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\web\\StudentInfo\\StudentCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\studentguardian.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\studentguardian.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\studentmarks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\studentmarks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\guardian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\guardian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\addstudentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\viewmodel\\studentmarksvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\viewmodel\\studentmarksvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\viewmodel\\studentguardianvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\viewmodel\\studentguardianvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\home\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\viewmodel\\guardianvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\viewmodel\\guardianvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\viewmodel\\marksvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\viewmodel\\marksvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\mark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\mark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|e:\\web\\studentinfo\\studentcrud\\studentcrud\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE9F8DC6-144C-4A15-8656-21A64FB47821}|StudentCRUD\\StudentCRUD.csproj|solutionrelative:studentcrud\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\Create.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-30T08:51:54.686Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-30T09:09:00.447Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\Student.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Student.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\Student.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T09:53:37.443Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-30T08:44:54.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentMarks.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\StudentMarks.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\StudentMarks.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\StudentMarks.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\StudentMarks.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-03T08:05:14.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentGuardian.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\StudentGuardian.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\StudentGuardian.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\StudentGuardian.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\StudentGuardian.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-06T04:54:36.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "StudentCRUD\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAvwOgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T08:40:48.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\Details.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-31T05:10:53.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Guardian.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Guardian.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\Guardian.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Guardian.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\Guardian.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T04:39:58.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentdbContext.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\StudentdbContext.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\StudentdbContext.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\StudentdbContext.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\StudentdbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADgvxgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T09:53:44.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddStudentViewModel.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\AddStudentViewModel.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\AddStudentViewModel.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\AddStudentViewModel.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\AddStudentViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T04:47:33.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentMarksVM.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\StudentMarksVM.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\ViewModel\\StudentMarksVM.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\StudentMarksVM.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\ViewModel\\StudentMarksVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T11:39:27.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentGuardianVM.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\StudentGuardianVM.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\ViewModel\\StudentGuardianVM.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\StudentGuardianVM.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\ViewModel\\StudentGuardianVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T04:43:47.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Delete.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Home\\Delete.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Home\\Delete.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Home\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-30T09:24:06.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GuardianVM.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\GuardianVM.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\ViewModel\\GuardianVM.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\GuardianVM.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\ViewModel\\GuardianVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-06T04:40:45.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MarksVM.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\MarksVM.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\ViewModel\\MarksVM.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\ViewModel\\MarksVM.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\ViewModel\\MarksVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T11:41:21.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Mark.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Mark.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Models\\Mark.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Models\\Mark.cs",
+              "RelativeToolTip": "StudentCRUD\\Models\\Mark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T09:53:31.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Program.cs",
+              "RelativeDocumentMoniker": "StudentCRUD\\Program.cs",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Program.cs",
+              "RelativeToolTip": "StudentCRUD\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T08:36:05.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentCRUD\\appsettings.json",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\appsettings.json",
+              "RelativeToolTip": "StudentCRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-30T08:28:45.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "StudentCRUD\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\web\\StudentInfo\\StudentCRUD\\StudentCRUD\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "StudentCRUD\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-30T09:57:31.276Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
